@@ -287,6 +287,9 @@ class SeasonVerifier:
                 # Add full year format with spaces: "2024-45" -> "2024 - 2025"
                 full_year_spaces = f"{parts[0]} - {parts[0][:2]}{parts[1]}" if len(parts[1]) == 2 else f"{parts[0]} - {parts[1]}"
                 season_variations.append(full_year_spaces)
+                # Short format with spaces: "2026-27" -> "2026 - 27" (e.g. Christian Brothers)
+                if len(parts[1]) == 2:
+                    season_variations.append(f"{parts[0]} - {parts[1]}")
                 # Add just the starting year for teams that use year_only URL format
                 if team_id in [377, 8530, 1079, 2678, 144, 1390]:  # MacMurray, Walsh, Findlay, Arkansas-Pine Bluff, Clark Atlanta, Sul Ross St.
                     season_variations.append(parts[0])

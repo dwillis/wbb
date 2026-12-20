@@ -153,7 +153,7 @@ class TeamConfig:
     }
     
     # Teams using .s-person-card structure
-    S_PERSON_CARD_TEAMS = [67, 169, 157, 603]  # Boston College, Creighton, Colorado, St. John's
+    S_PERSON_CARD_TEAMS = [67, 169, 157, 603, 811]  # Boston College, Creighton, Colorado, St. John's, Wyoming (Dec 2026; overrides CUSTOM_JS entry)
     
     # Table-based teams
     TABLE_BASED_TEAMS = {
@@ -207,7 +207,7 @@ class TeamConfig:
         630: {'url_format': 'iowa_table'},
         706: {'url_format': 'iowa_table'},
         365: {'url_format': 'season_path'},
-        692: {'url_format': 'season_first'},
+        692: {'url_format': 'default'},  # Tennessee Tech - moved to Sidearm /roster/2026-27 (Dec 2026)
         648: {'url_format': 'season_path'},
         127: {'url_format': 'season_first'},
         987: {'url_format': 'season_first'},
@@ -240,14 +240,12 @@ class TeamConfig:
         449: {'url_format': 'season_first'},
         455: {'url_format': 'season_first'},
         486: {'url_format': 'season_first'},
-        510: {'url_format': 'season_first'},
         517: {'url_format': 'season_first'},
         525: {'url_format': 'season_first'},
         532: {'url_format': 'season_first'},
         538: {'url_format': 'season_first'},
         544: {'url_format': 'season_first'},
         569: {'url_format': 'season_first'},
-        591: {'url_format': 'season_first'},
         641: {'url_format': 'season_first'},
         684: {'url_format': 'season_first'},
         74: {'url_format': 'season_first'},
@@ -307,6 +305,7 @@ class TeamConfig:
         509: {'selector': 'sidearm_oas_roster', 'url_format': 'default'},  # Northwestern - Sidearm OAS frontend
         736: {'selector': 'sidearm_oas_roster', 'url_format': 'season_path_table'},  # Vanderbilt - Sidearm OAS frontend
         754: {'selector': 'sidearm_oas_roster', 'url_format': 'default'},  # Washington State - Sidearm OAS frontend
+        370: {'selector': 'sidearm_oas_roster', 'url_format': 'default'},  # Loyola Marymount - Sidearm OAS frontend (Dec 2026)
         415: {'selector': 'sidearm_oas_roster', 'url_format': 'season_path'},  # Miami - Sidearm OAS frontend (table/cards/list variants)
         528: {'selector': 'oregon_state_roster', 'url_format': 'default'},
         129: {'selector': 'central_michigan_roster', 'url_format': 'default'},
