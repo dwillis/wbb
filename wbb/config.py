@@ -112,6 +112,14 @@ class TeamConfig:
         113: {'url_format': 'default'},  # UC Santa Cruz
         768: {'url_format': 'default'},  # West Virginia
         810: {'url_format': 'default'},  # Wright St.
+        194: {'url_format': 'default'},  # Duquesne
+        236: {'url_format': 'default'},  # Fordham
+        627: {'url_format': 'default'},  # San Diego
+        683: {'url_format': 'default'},  # Stony Brook
+        691: {'url_format': 'default'},  # Tennessee St.
+        740: {'url_format': 'default'},  # Virginia Commonwealth
+        28755: {'url_format': 'default'},  # Florida Gulf Coast
+        11504: {'url_format': 'four_digit_year'},  # Queens (NC)
     }
 
     NUXT_JS_TEAMS = {
@@ -341,7 +349,6 @@ class TeamConfig:
         30151: {'type': 'standard', 'url_format': 'four_digit_year'},  # Shorter - uses standard Sidearm with /roster/2024-2025
         30160: {'type': 'standard', 'url_format': 'four_digit_year'},  # Houghton - uses standard Sidearm with /roster/2024-2025
         11403: {'type': 'standard', 'url_format': 'four_digit_year'},  # Colo. Christian - uses standard Sidearm with /roster/2024-2025
-        11504: {'type': 'standard', 'url_format': 'four_digit_year'},  # Queens (NC) - uses standard Sidearm with /roster/2024-2025
         11839: {'type': 'standard', 'url_format': 'four_digit_year'},  # Pitt.-Greensburg - uses standard Sidearm with /roster/2024-2025
         12799: {'type': 'standard', 'url_format': 'four_digit_year'},  # Wheeling - uses standard Sidearm with /roster/2024-2025
         323: {'type': 'standard', 'url_format': 'four_digit_year'},  # Johnson C. Smith - uses standard Sidearm with /roster/2024-2025

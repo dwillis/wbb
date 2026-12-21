@@ -1445,13 +1445,13 @@ class PersonCardScraper(BaseScraper):
     """Scraper for server-rendered Sidearm .s-person-card list layouts.
 
     Each player card reads "Jersey Number N <name> Position P Academic Year Y
-    Height H [Custom Field N X] Hometown T [Last School S] [Major M] [Previous School Previous School|College: X] Full Bio".
+    Height H [Custom Field N X] Hometown T [Last School S] [Major M] [Previous School Previous School|College|Transfer: X] Full Bio".
     """
 
     CARD_RE = re.compile(
         r"Jersey Number (\S+) (.+?) Position (.*?) Academic Year (.*?) Height (.*?)(?: Custom Field \d+ .*?)? "
         r"Hometown (.*?)(?: Last School (.*?))?(?: Major .*?)?"
-        r"(?: Previous School (?:Previous School|College): (.*?))? Full Bio for"
+        r"(?: Previous School (?:Previous School(?:\(s\))?|College|Transfer): (.*?))?(?: Major .*?)? Full Bio for"
     )
 
     def scrape_roster(self, team: Dict, season: str, url_format: str = "default") -> List[Player]:
